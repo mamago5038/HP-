@@ -201,54 +201,35 @@
     <div class="container">
       <h2 class="sec-title">セールのお知らせ</h2>
 
-      <!-- 終了したセール：秋の衣替えキャンペーンセール（2026年9月17日（木）～10月31日（土）、終了済み）。次回セール時はこの sale-archive の中身を差し替えて hidden を外し、sale-empty に hidden を付ける -->
-      <div class="sale-archive" hidden>
+      <!-- 開催中のセール：冬の応援キャンペーン（2026年12月1日（火）～2027年2月28日（日））。自動では切り替わらないので、終了後はこの sale-archive に hidden を付け、下の sale-empty の hidden を外す -->
+      <div class="sale-archive">
 
         <div class="sale-info">
 
-          <h3 class="sale-campaign-title">秋の衣替えキャンペーンセール</h3>
+          <h3 class="sale-campaign-title">冬の応援キャンペーン開催中</h3>
 
           <div class="sale-period">
             <span class="sale-period__badge">開催期間</span>
-            <span class="sale-period__dates">2026年9月17日（木）～10月31日（土）</span>
+            <span class="sale-period__dates">2026年12月1日（火）～2027年2月28日（日）</span>
           </div>
 
           <p class="sale-desc">
-            朝晩が涼しくなり、毛布や秋冬物を準備する季節になりました。<br>
-            寒くなってから慌てないように、今のうちに毛布・羽毛布団・ジャンパー・ダウンをきれいにしておきませんか。
+            寒い季節の「洗いたいけど乾かない」「大きくて家では洗えない」を、ママ号がお手伝いします。
           </p>
           <p class="sale-desc">
-            夏に着た衣類も、汗や皮脂が残ったまま保管すると、黄ばみやにおいの原因になることがあります。<br>
-            衣替えで出てきた秋冬物と、しまう前の夏物をまとめてお持ちください。
+            ジャンパー・ダウン・コートなどの冬物衣類から、毛布・布団・ラグまで、キャンペーン料金でお預かりします。対象品・税込料金は、下のチラシをご覧ください。チラシはタップして拡大できます。
           </p>
 
           <div class="sale-flyer">
-            <img src="autumn-sale.jpeg" alt="秋の衣替えキャンペーンセールの料金チラシ" class="sale-banner-img sale-lightbox-trigger" width="1522" height="1075" loading="lazy">
+            <img src="winter-sale.jpg" alt="冬の応援キャンペーンのチラシ。ジャンパー・ダウン・コート類、ラグ・毛布・布団が対象" class="sale-banner-img sale-lightbox-trigger" width="1536" height="1084" fetchpriority="high">
           </div>
 
-          <details class="sale-price-detail">
-            <summary>料金を文字で確認する</summary>
-            <div class="sale-price-detail__body">
-              <p><strong>寝具類</strong>：タオルケット（S）・綿毛布（S）各500円／夏掛け（S）800円／毛布（1枚物）600円／毛布合わせ・毛布丹前 800円／毛布合わせ（W）1,600円／羽毛肌掛 2,000円／羽毛布団（S）4,500円　※Wサイズはタオルケット・綿毛布・夏掛けが300円プラス、羽毛布団が1,000円プラス</p>
-              <p><strong>夏物まとめ洗い</strong>：Tシャツ・ポロシャツ・綿シャツ・オープンシャツ・ブラウス・タンクトップ・ベスト・セーター（薄手）・カーディガン（薄手）・ハーフパンツ・帽子から、どれでも3点1,000円／どれでも5点1,500円（組み合わせ自由）</p>
-              <p><strong>ジャンパー類</strong>（ジャンパー・防寒ベスト・アノラック・防寒ズボン・コート・オーバー）：各650円　※防水加工を付ける場合は350円プラス</p>
-              <p><strong>ダウン類</strong>：ダウンジャケット 1,800円／ダウンコート 2,500円／ライトダウン・ダウンベスト・キッズ用ダウン 各1,000円</p>
-              <p class="sale-price-detail__note">※掲載料金はすべて税込価格です。詳しくは上記のチラシ画像もあわせてご確認ください。</p>
-            </div>
-          </details>
-
           <p class="sale-desc">
-            寒くなる前の早めのお手入れがおすすめです。衣替えのお品物を、ぜひお近くの店舗へお持ちください。
+            重い寝具やラグには、無料集配もぜひご利用ください。お電話・公式LINEからお気軽にどうぞ。
           </p>
 
           <!-- 問い合わせ案内 -->
           <div class="sale-inquiry">
-            <p class="sale-inquiry__title">衣替えのお品物をまとめてお持ちください</p>
-            <ul class="sale-inquiry__items">
-              <li class="sale-inquiry__item">毛布・羽毛布団など、寒くなる前のお手入れに</li>
-              <li class="sale-inquiry__item">夏物衣類をしまう前の、まとめ洗いに</li>
-              <li class="sale-inquiry__item">料金や対象品は、チラシをタップして拡大確認できます</li>
-            </ul>
             <div class="sale-btn-pair">
               <a href="https://lin.ee/rT3CLPX" class="btn-line btn-line--lg" target="_blank" rel="noopener noreferrer">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 10.6c0-4.9-4.9-8.9-11-8.9S0 5.7 0 10.6c0 4.4 3.9 8.1 9.2 8.8.4.1.9.3 1 .6.1.3.1.7 0 1l-.2.9c0 .3-.2 1.1 1 .6s6.2-3.7 8.5-6.3c1.6-1.7 2.5-3.5 2.5-5.6z"/></svg>
@@ -270,7 +251,7 @@
       </div>
 
       <!-- ▼ セールなし時の表示 -->
-      <div class="sale-empty">
+      <div class="sale-empty" hidden>
         <p>ただいま開催中のセールはございません。<br>次回のセール情報は、決まり次第こちらでお知らせいたします。</p>
         <p class="sale-empty__line">公式LINEでも、セールやお得な情報をお届けしております。<br>今なら友だち追加で<strong>300円OFFクーポン</strong>をプレゼント中です。</p>
         <a href="https://lin.ee/rT3CLPX" class="btn-line btn-line--lg" target="_blank" rel="noopener noreferrer">
