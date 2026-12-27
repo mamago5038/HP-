@@ -39,7 +39,7 @@
   <meta name="twitter:description" content="五所川原市を中心に青森県津軽地方一円で無料集配を行うクリーニング専門店。LINEで簡単予約。">
   <meta name="twitter:image"       content="https://cleaning-mamago.com/feature-banner.jpg">
 
-  <link rel="stylesheet" href="style.css?v=20261105d">
+  <link rel="stylesheet" href="style.css?v=20261227a">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
   <script src="scroll-clean.js" defer></script>
@@ -266,7 +266,70 @@
   <!-- 季節のお知らせ：洋服のお直し（前回の「夏物・寝具のしまい洗い」は seasonal-laundry.webp を使用） -->
   <section class="seasonal-notice" id="seasonal-notice">
     <div class="container">
-      <div class="seasonal-notice__card">
+      <!-- 年末年始休業のお知らせ（2027年1月4日以降に削除する） -->
+      <div class="seasonal-notice__card seasonal-notice__card--newyear">
+        <p class="seasonal-notice__badge seasonal-notice__badge--newyear">年末年始のお知らせ</p>
+        <h2 class="seasonal-notice__title">年末年始の休業日のご案内</h2>
+        <div class="seasonal-notice__content seasonal-notice__content--newyear">
+          <div class="newyear-illust" aria-hidden="true">
+            <svg viewBox="0 0 240 190" width="240" height="190" xmlns="http://www.w3.org/2000/svg">
+              <!-- 初日の出 -->
+              <circle cx="120" cy="92" r="62" fill="#fde7e3"/>
+              <circle cx="120" cy="92" r="46" fill="#d6342b"/>
+              <g stroke="#e8b445" stroke-width="4" stroke-linecap="round">
+                <path d="M120 14v14M64 34l10 10M176 34l-10 10M30 84h14M196 84h14"/>
+              </g>
+              <!-- 門松（左） -->
+              <g>
+                <rect x="28" y="120" width="52" height="46" rx="6" fill="#c98b3f"/>
+                <rect x="28" y="132" width="52" height="5" fill="#a86e28"/>
+                <rect x="28" y="150" width="52" height="5" fill="#a86e28"/>
+                <path d="M40 124 L46 52 L58 124Z" fill="#7bb661"/>
+                <path d="M52 124 L62 38 L74 124Z" fill="#5a9a47"/>
+                <path d="M34 124 L24 74 L46 124Z" fill="#2f7d3e"/>
+                <path d="M68 124 L84 76 L76 124Z" fill="#2f7d3e"/>
+              </g>
+              <!-- 門松（右） -->
+              <g>
+                <rect x="160" y="120" width="52" height="46" rx="6" fill="#c98b3f"/>
+                <rect x="160" y="132" width="52" height="5" fill="#a86e28"/>
+                <rect x="160" y="150" width="52" height="5" fill="#a86e28"/>
+                <path d="M172 124 L178 52 L190 124Z" fill="#7bb661"/>
+                <path d="M184 124 L194 38 L206 124Z" fill="#5a9a47"/>
+                <path d="M166 124 L156 74 L178 124Z" fill="#2f7d3e"/>
+                <path d="M200 124 L216 76 L208 124Z" fill="#2f7d3e"/>
+              </g>
+              <!-- 梅の花 -->
+              <g fill="#f4a3b5">
+                <circle cx="104" cy="168" r="6"/><circle cx="116" cy="162" r="6"/><circle cx="128" cy="168" r="6"/><circle cx="110" cy="178" r="6"/><circle cx="122" cy="178" r="6"/>
+              </g>
+              <circle cx="116" cy="170" r="3.5" fill="#e8b445"/>
+            </svg>
+          </div>
+          <div class="seasonal-notice__text">
+            <p class="newyear-lead">本年も大変お世話になりました</p>
+            <p class="seasonal-notice__body">
+              本年も格別のご愛顧を賜り、誠にありがとうございました。<br>
+              年末年始は下記の期間、お休みをいただきます。
+            </p>
+            <div class="newyear-schedule">
+              <div class="newyear-schedule__row">
+                <p class="newyear-schedule__name">クリーニングのママ号</p>
+                <p class="newyear-schedule__date"><strong>12月31日(木)</strong> 〜 <strong>1月3日(日)</strong></p>
+                <p class="newyear-schedule__open">1月4日(月)より通常営業</p>
+              </div>
+              <div class="newyear-schedule__row">
+                <p class="newyear-schedule__name">トライアル広田</p>
+                <p class="newyear-schedule__date"><strong>12月30日(水)</strong> 〜 <strong>1月3日(日)</strong></p>
+                <p class="newyear-schedule__open">1月4日(月)より通常営業</p>
+              </div>
+            </div>
+            <p class="seasonal-notice__note">※お休み中のLINE・お問い合わせは、1月4日以降に順次ご返信いたします。ご不便をおかけしますが、何卒よろしくお願い申し上げます。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="seasonal-notice__card seasonal-notice__card--second">
         <p class="seasonal-notice__badge">季節のお知らせ</p>
         <h2 class="seasonal-notice__title">お気に入りの服、あきらめないで！洋服のお直し承ります</h2>
         <div class="seasonal-notice__content seasonal-notice__content--flyer">

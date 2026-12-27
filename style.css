@@ -3481,3 +3481,36 @@ details[open] .faq-q::after {
     padding: 14px 20px 18px 66px;
   }
 }
+
+/* ===========================
+   年末年始のお知らせ
+=========================== */
+.seasonal-notice__card--newyear { border-color: #e8b445; }
+.seasonal-notice__card--newyear::before { background: linear-gradient(180deg, #d6342b, #e8b445); }
+.seasonal-notice__badge--newyear { background: #d6342b; }
+.seasonal-notice__card--second { margin-top: 24px; }
+.seasonal-notice__content--newyear {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+}
+.newyear-illust svg { display: block; width: 100%; height: auto; max-width: 240px; margin: 0 auto; }
+.newyear-lead { font-weight: 800; color: #d6342b; font-size: 1.02rem; margin-bottom: 8px; }
+.newyear-lead span { font-size: 0.75rem; font-weight: 500; color: var(--text-mid); margin-left: 6px; }
+.newyear-schedule { display: grid; gap: 10px; margin: 14px 0; max-width: 560px; }
+.newyear-schedule__row {
+  background: #fff8ec;
+  border: 1.5px solid #e8b445;
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+.newyear-schedule__name { font-size: 0.82rem; font-weight: 700; color: var(--text-mid); margin-bottom: 2px; }
+.newyear-schedule__date { font-size: 1.05rem; color: var(--text); }
+.newyear-schedule__date strong { color: #d6342b; font-size: 1.2rem; }
+.newyear-schedule__open { font-size: 0.82rem; color: var(--text-mid); margin-top: 2px; }
+@media (max-width: 640px) {
+  .seasonal-notice__content--newyear { grid-template-columns: 1fr; gap: 16px; }
+  .newyear-illust svg { max-width: 190px; }
+  .newyear-schedule__date { font-size: 0.98rem; }
+}
