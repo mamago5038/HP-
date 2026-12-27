@@ -12,7 +12,18 @@
     faq: 'FAQ欄',
     company: '会社紹介欄',
     shops: '店舗・アクセス欄',
-    contact: 'お問い合わせCTA欄'
+    contact: 'お問い合わせCTA欄',
+    // 法人ページ（/b2b/）
+    'b2b-hero': '法人ページ:冒頭',
+    'b2b-who': '法人ページ:対象企業',
+    'b2b-record': '法人ページ:取引実績',
+    'b2b-strength': '法人ページ:特長',
+    'b2b-items': '法人ページ:対応品目',
+    'b2b-area': '法人ページ:対応エリア',
+    'b2b-flow': '法人ページ:ご相談の流れ',
+    'b2b-faq': '法人ページ:FAQ',
+    'b2b-contact': '法人ページ:相談窓口',
+    'b2b-company': '法人ページ:会社情報'
   };
 
   function getButtonLocation(el) {
@@ -22,6 +33,14 @@
     if (section && SECTION_LABELS[section.id]) return SECTION_LABELS[section.id];
     if (el.closest('.cta-section')) return 'お問い合わせCTA欄';
     return 'その他';
+  }
+
+  // 法人向けの問い合わせか？
+  //  - /b2b/ 配下のページ、または data-inquiry="b2b" が付いた要素の中のクリック
+  //  - 既存の一般向けページ・ボタンは data-inquiry を付けない限り、従来どおり（挙動は変わらない）
+  function isB2b(el) {
+    if (el.closest('[data-inquiry="b2b"]')) return true;
+    return /^\/b2b(\/|$)/.test(window.location.pathname);
   }
 
   function getStoreName(el) {
@@ -47,6 +66,7 @@
     };
     if (params.store_name) payload.store_name = params.store_name;
     if (params.contact_method) payload.contact_method = params.contact_method;
+    if (params.inquiry_type) payload.inquiry_type = params.inquiry_type;
     gtag('event', name, payload);
   }
 
@@ -61,6 +81,18 @@
                 el.classList.contains('map-lightbox-trigger');
 
     if (!isLine && !isTel && !isMap) return;
+
+    // 法人向けの電話・LINEは専用イベントだけを送る（一般向けの tel_click / line_click / reservation_click には混ぜない）
+    // ※ 数えているのは「ボタンを押した回数」。実際の問い合わせ件数ではない
+    if (isB2b(el) && (isLine || isTel)) {
+      sendEvent(isTel ? 'b2b_tel_click' : 'b2b_line_click', {
+        link_url: href,
+        link_text: getLinkText(el),
+        button_location: getButtonLocation(el),
+        inquiry_type: 'b2b'
+      });
+      return;
+    }
 
     var buttonLocation = getButtonLocation(el);
     var storeName = getStoreName(el);

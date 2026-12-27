@@ -3514,3 +3514,178 @@ details[open] .faq-q::after {
   .newyear-illust svg { max-width: 190px; }
   .newyear-schedule__date { font-size: 0.98rem; }
 }
+
+/* ===========================
+   法人のお客様ページ（/b2b/）
+   ※ b2b- で始まるクラスのみ。既存クラスは変更しない
+=========================== */
+.b2b-page main { display: block; }
+.b2b-hero { padding: 120px 0 56px; }
+.b2b-hero .container { max-width: 900px; }
+.b2b-hero__eyebrow {
+  display: inline-block;
+  font-size: 0.85rem; font-weight: 700; color: var(--green-dark);
+  background: var(--green-pale); border: 1.5px solid var(--green-border);
+  border-radius: 100px; padding: 4px 16px; margin-bottom: 16px;
+}
+.b2b-hero__title {
+  font-size: clamp(1.55rem, 3.6vw, 2.3rem);
+  font-weight: 900; color: var(--text); line-height: 1.5; margin-bottom: 20px;
+}
+.b2b-hero__lead {
+  max-width: 760px; margin: 0 auto 30px; text-align: left;
+  font-size: 1rem; line-height: 2; color: var(--text-mid);
+}
+.b2b-cta {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 14px;
+  margin-bottom: 22px;
+}
+.b2b-btn-tel {
+  display: inline-flex; align-items: center; justify-content: center; gap: 14px;
+  padding: 16px 34px; border-radius: 50px;
+  background: var(--pink-dark); color: #fff; line-height: 1.25;
+  box-shadow: 0 6px 18px rgba(158, 58, 85, 0.28);
+  transition: transform 0.15s, background 0.2s;
+}
+.b2b-btn-tel:hover { background: #862f48; transform: translateY(-2px); opacity: 1; }
+.b2b-btn-tel svg { flex: none; }
+.b2b-btn-tel__text { display: flex; flex-direction: column; align-items: flex-start; }
+.b2b-btn-tel__label { font-size: 0.8rem; font-weight: 700; }
+.b2b-btn-tel__num { font-size: 1.65rem; font-weight: 900; letter-spacing: 0.04em; }
+.b2b-btn-line { padding: 16px 34px; }
+.b2b-hero__notes {
+  max-width: 640px; margin: 0 auto; text-align: left; font-size: 0.88rem;
+  color: var(--text-mid); line-height: 1.8; list-style: none; padding: 0;
+}
+.b2b-hero__notes li { position: relative; padding-left: 1.1em; }
+.b2b-hero__notes li::before { content: "・"; position: absolute; left: 0; }
+
+.b2b-sec { padding: 72px 0; background: var(--pink-pale); }
+.b2b-sec--tint { background: var(--green-pale); }
+.b2b-sec--contact { background: var(--pink-light); }
+.b2b-lead { text-align: center; color: var(--text-mid); line-height: 1.9; margin: 8px 0 24px; }
+.b2b-small { font-size: 0.85rem; color: var(--text-mid); line-height: 1.8; opacity: 0.9; }
+.b2b-sec .b2b-small { text-align: center; margin-top: 18px; }
+.b2b-dl .b2b-small { text-align: left; margin-top: 4px; }
+
+.b2b-cards {
+  display: grid; gap: 18px; margin-top: 36px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.b2b-card {
+  background: var(--white); border: 1.5px solid var(--green-border);
+  border-radius: var(--radius-lg); padding: 24px 24px 22px; box-shadow: var(--shadow);
+}
+.b2b-card__title {
+  font-size: 1.05rem; font-weight: 800; color: var(--green-dark); line-height: 1.55; margin-bottom: 8px;
+}
+.b2b-card p { font-size: 0.93rem; color: var(--text-mid); line-height: 1.85; }
+
+.b2b-checks { list-style: none; max-width: 640px; margin: 32px auto 0; padding: 0; display: grid; gap: 12px; }
+.b2b-checks li {
+  position: relative; background: var(--white); border-radius: var(--radius);
+  padding: 14px 20px 14px 52px; color: var(--text-mid); box-shadow: var(--shadow); line-height: 1.7;
+}
+.b2b-checks li::before {
+  content: "✔"; position: absolute; left: 18px; top: 50%; transform: translateY(-50%);
+  width: 24px; height: 24px; border-radius: 50%; background: var(--green); color: #fff;
+  font-size: 0.8rem; display: flex; align-items: center; justify-content: center;
+}
+
+.b2b-tags { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 0; margin: 8px 0 0; }
+.b2b-tags li {
+  background: var(--white); border: 1.5px solid var(--green-border); color: var(--green-dark);
+  font-weight: 800; border-radius: 100px; padding: 10px 24px;
+}
+
+.b2b-panel {
+  max-width: 760px; margin: 32px auto 0; background: var(--white);
+  border: 1.5px solid var(--border); border-radius: var(--radius-lg); padding: 28px 32px; box-shadow: var(--shadow);
+}
+.b2b-panel p { color: var(--text-mid); line-height: 2; }
+.b2b-panel p + p { margin-top: 0.8em; }
+
+.b2b-flow { list-style: none; counter-reset: step; max-width: 760px; margin: 32px auto 0; padding: 0; display: grid; gap: 14px; }
+.b2b-flow li {
+  counter-increment: step; position: relative; background: var(--white);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 22px 18px 74px;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.b2b-flow li::before {
+  content: counter(step); position: absolute; left: 20px; top: 50%; transform: translateY(-50%);
+  width: 38px; height: 38px; border-radius: 50%; background: var(--green); color: #fff;
+  font-weight: 900; display: flex; align-items: center; justify-content: center;
+}
+.b2b-flow strong { color: var(--text); font-size: 1.02rem; }
+.b2b-flow span { color: var(--text-mid); font-size: 0.92rem; line-height: 1.8; }
+
+#b2b-faq .faq { margin-top: 36px; }
+
+.b2b-contact__list {
+  list-style: none; padding: 0; margin: 0 auto; max-width: 900px;
+  display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.b2b-contact__item {
+  background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius-lg);
+  padding: 26px 26px 22px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px;
+}
+.b2b-contact__item--tel { border-color: var(--pink-dark); border-width: 2.5px; }
+.b2b-contact__name { font-size: 1.1rem; font-weight: 800; color: var(--text); }
+.b2b-contact__item p { font-size: 0.9rem; color: var(--text-mid); line-height: 1.85; }
+.b2b-btn-tel--block, .b2b-btn-line--block { width: 100%; }
+.b2b-privacy { max-width: 900px; margin: 22px auto 0; font-size: 0.82rem; color: var(--text-mid); line-height: 1.8; }
+
+.b2b-dl { max-width: 760px; margin: 32px auto 0; display: grid; gap: 0; border-top: 1.5px solid var(--border); }
+.b2b-dl > div { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 16px 6px; border-bottom: 1.5px solid var(--border); }
+.b2b-dl dt { font-weight: 800; color: var(--text); }
+.b2b-dl dd { margin: 0; color: var(--text-mid); line-height: 1.8; }
+.b2b-back { text-align: center; margin-top: 28px; color: var(--text-mid); }
+.b2b-back a { color: var(--pink); font-weight: 700; text-decoration: underline; }
+
+/* 工場写真（後から追加。写真がない間はHTML側のセクションごとコメントアウトしておく） */
+.b2b-gallery { display: grid; gap: 16px; margin-top: 32px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.b2b-gallery__item { margin: 0; background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.b2b-gallery__item img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.b2b-gallery__item figcaption { padding: 10px 14px 12px; font-size: 0.85rem; color: var(--text-mid); }
+
+@media (max-width: 640px) {
+  .b2b-hero { padding: 104px 0 40px; }
+  .b2b-hero__lead { font-size: 0.95rem; line-height: 1.95; }
+  .b2b-cta { flex-direction: column; }
+  .b2b-btn-tel, .b2b-btn-line { width: 100%; padding-left: 20px; padding-right: 20px; }
+  .b2b-btn-tel__num { font-size: 1.5rem; }
+  .b2b-sec { padding: 52px 0; }
+  .b2b-panel { padding: 22px 20px; }
+  .b2b-flow li { padding: 16px 16px 16px 66px; }
+  .b2b-flow li::before { left: 14px; }
+  .b2b-dl > div { grid-template-columns: 1fr; gap: 2px; padding: 14px 4px; }
+  .b2b-contact__list { grid-template-columns: 1fr; }
+  #b2b-faq .faq-q { padding: 18px 48px 18px 66px; font-size: 0.98rem; }
+  #b2b-faq .faq-q::before { width: 46px; }
+  #b2b-faq .faq-a { padding: 16px 18px 20px 20px; }
+}
+
+/* トップページ 法人ブロック → /b2b/ への導線 */
+.corporate__b2b-link { text-align: center; margin-top: 18px; font-size: 0.95rem; line-height: 1.8; }
+.corporate__b2b-link a { color: var(--green-dark); font-weight: 800; text-decoration: underline; }
+
+/* 協力会社としての強み（ユニフォームレンタル会社様向け） */
+.b2b-sec--partner { padding: 56px 0 8px; background: var(--pink-pale); }
+.b2b-partner {
+  max-width: 860px; margin: 0 auto; background: var(--white);
+  border: 2px solid var(--green); border-radius: var(--radius-lg);
+  padding: 32px 36px; box-shadow: var(--shadow); text-align: center;
+}
+.b2b-partner__eyebrow {
+  display: inline-block; font-size: 0.82rem; font-weight: 800; color: #fff;
+  background: var(--green); border-radius: 100px; padding: 4px 16px; margin-bottom: 14px;
+}
+.b2b-partner__title { font-size: clamp(1.15rem, 2.6vw, 1.5rem); font-weight: 900; color: var(--text); line-height: 1.65; margin-bottom: 14px; }
+.b2b-partner__text { text-align: left; color: var(--text-mid); line-height: 2; margin-bottom: 10px; }
+.b2b-partner__note { text-align: left; font-size: 0.86rem; color: var(--text-mid); line-height: 1.85; opacity: 0.9; }
+@media (max-width: 640px) {
+  .b2b-partner { padding: 24px 20px; }
+  .b2b-partner__title { text-align: left; }
+}
+
+.b2b-nb { display: inline-block; }
