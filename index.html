@@ -267,7 +267,7 @@
   <section class="seasonal-notice" id="seasonal-notice">
     <div class="container">
       <!-- 年末年始休業のお知らせ（2027年1月4日以降に削除する） -->
-      <div class="seasonal-notice__card seasonal-notice__card--newyear">
+      <div class="seasonal-notice__card seasonal-notice__card--newyear" id="newyear-notice" data-hide-from="2027-01-04">
         <p class="seasonal-notice__badge seasonal-notice__badge--newyear">年末年始のお知らせ</p>
         <h2 class="seasonal-notice__title">年末年始の休業日のご案内</h2>
         <div class="seasonal-notice__content seasonal-notice__content--newyear">
@@ -328,6 +328,20 @@
           </div>
         </div>
       </div>
+
+      <script>
+        // 年末年始のお知らせは data-hide-from の日付（日本時間 0:00）以降、自動で非表示にする
+        (function () {
+          var el = document.getElementById('newyear-notice');
+          if (!el) return;
+          var jst = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+          if (jst >= el.getAttribute('data-hide-from')) {
+            el.style.display = 'none';
+            var next = document.querySelector('.seasonal-notice__card--second');
+            if (next) next.style.marginTop = '0';
+          }
+        })();
+      </script>
 
       <div class="seasonal-notice__card seasonal-notice__card--second">
         <p class="seasonal-notice__badge">季節のお知らせ</p>
